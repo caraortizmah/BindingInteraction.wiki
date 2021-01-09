@@ -1,6 +1,6 @@
 Welcome to the BindingInteraction wiki!
 
-# The MHC BindingInteraction pipeline Manual
+# Manual
 
 ## Overall
 
